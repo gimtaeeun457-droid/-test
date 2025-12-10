@@ -1,0 +1,147 @@
+﻿namespace 키오스크test
+{
+    partial class Form9
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            label1 = new Label();
+            label2 = new Label();
+            label3 = new Label();
+            label4 = new Label();
+            lb1 = new Label();
+            lb2 = new Label();
+            lb3 = new Label();
+            button1 = new Button();
+            SuspendLayout();
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("맑은 고딕", 14.25F, FontStyle.Bold, GraphicsUnit.Point);
+            label1.Location = new Point(181, 51);
+            label1.Name = "label1";
+            label1.Size = new Size(69, 25);
+            label1.TabIndex = 0;
+            label1.Text = "퇴실증";
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Location = new Point(88, 122);
+            label2.Name = "label2";
+            label2.Size = new Size(58, 15);
+            label2.TabIndex = 1;
+            label2.Text = "회원정보:";
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Location = new Point(88, 174);
+            label3.Name = "label3";
+            label3.Size = new Size(58, 15);
+            label3.TabIndex = 1;
+            label3.Text = "퇴실일시:";
+            // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.Location = new Point(88, 224);
+            label4.Name = "label4";
+            label4.Size = new Size(58, 15);
+            label4.TabIndex = 1;
+            label4.Text = "남은시간:";
+            // 
+            // lb1
+            // 
+            lb1.AutoSize = true;
+            lb1.Location = new Point(152, 122);
+            lb1.Name = "lb1";
+            lb1.Size = new Size(12, 15);
+            lb1.TabIndex = 2;
+            lb1.Text = "-";
+            lb1.Click += label6_Click;
+            // 
+            // lb2
+            // 
+            lb2.AutoSize = true;
+            lb2.Location = new Point(152, 174);
+            lb2.Name = "lb2";
+            lb2.Size = new Size(12, 15);
+            lb2.TabIndex = 2;
+            lb2.Text = "-";
+            // 
+            // lb3
+            // 
+            lb3.AutoSize = true;
+            lb3.Location = new Point(152, 224);
+            lb3.Name = "lb3";
+            lb3.Size = new Size(12, 15);
+            lb3.TabIndex = 2;
+            lb3.Text = "-";
+            // 
+            // button1
+            // 
+            button1.Location = new Point(170, 326);
+            button1.Name = "button1";
+            button1.Size = new Size(89, 38);
+            button1.TabIndex = 3;
+            button1.Text = "확인";
+            button1.UseVisualStyleBackColor = true;
+            button1.Click += button1_Click;
+            // 
+            // Form9
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(482, 450);
+            Controls.Add(button1);
+            Controls.Add(lb3);
+            Controls.Add(lb2);
+            Controls.Add(lb1);
+            Controls.Add(label4);
+            Controls.Add(label3);
+            Controls.Add(label2);
+            Controls.Add(label1);
+            Name = "Form9";
+            Text = "Form9";
+            Load += Form9_Load;
+            ResumeLayout(false);
+            PerformLayout();
+        }
+
+        #endregion
+
+        private Label label1;
+        private Label label2;
+        private Label label3;
+        private Label label4;
+        private Label lb1;
+        private Label lb2;
+        private Label lb3;
+        private Button button1;
+    }
+}
